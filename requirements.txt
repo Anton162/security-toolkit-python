@@ -1,0 +1,8 @@
+# Python Security Toolkit — dependencies
+# All scripts use only the Python 3.9+ standard library.
+# No additional packages are required for core functionality.
+
+# Optional: for coloured output on Windows without ANSI support
+# colorama>=0.4.6
+
+# Python >= 3.9 is required (uses dict | None union type syntax)
